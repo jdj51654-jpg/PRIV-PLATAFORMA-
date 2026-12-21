@@ -1,5 +1,5 @@
 # PRIV-PLATAFORMA-
-# PRIV-PLATAFORMA-
+# 
 
 Repositório privado do projeto de plataforma de conteúdos exclusivos para maiores de 18 anos.
 
